@@ -13,16 +13,17 @@ function App() {
   return (
     <div className="App">
       <Header />
-      <Hero />
-      <About />
-      <Education />
-      <Experience />
-      <Publications />
-      <Projects />
-      <Skills />
-      <Contact />
+      <main>
+        <Hero />
+        <About />
+        <Projects />
+        <Publications />
+        <Education />
+        <Experience />
+        <Skills />
+        <Contact />
+      </main>
     </div>
   );
 }
-
 export default App;
